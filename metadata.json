@@ -1,0 +1,6 @@
+{
+  "name": "JclassicWave",
+  "description": "A premium cinematic movie and TV show streaming discovery platform with custom interactive players, multi-server selectors, watch history tracking, watchlist management, and dynamic AI-powered movie search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
